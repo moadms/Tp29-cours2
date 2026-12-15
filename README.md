@@ -36,13 +36,13 @@ docker compose up -d
 ## 📸 Étapes & Captures
 
 ### 1. Page d'accueil Overview (`http://localhost:15672`)
-![RabbitMQ Overview](docs/images/01-rabbitmq-overview.png)
+![RabbitMQ Overview](docs/images/01-rabbitmq-overview.jpg)
 
-### 2. Exchange `2iteExchange` + Binding vers `2iteQueue` + `Publish message`
+### 2. Exchange `2iteExchange` (`direct`, `durable: true`) et Binding
 ![Exchange 2iteExchange](docs/images/02-rabbitmq-exchange-2iteExchange.png)
 
-### 3. Queue `2iteQueue` (`Ready: 1`) + Lecture (`Get messages`)
-![Queue 2iteQueue](docs/images/03-rabbitmq-queue-2iteQueue.png)
+### 3. Lecture des messages (`Get Message(s)` avec `Nack message requeue true`)
+![Queue Get Messages](docs/images/03-rabbitmq-queue-2iteQueue.png)
 
 ---
 
